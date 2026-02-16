@@ -1,0 +1,444 @@
+{
+  "timestamp": "2026-01-29T06:48:47.956303",
+  "golden_dataset": "evals/golden_transactions.csv",
+  "total_tests": 25,
+  "passed": 8,
+  "failed": 17,
+  "pass_rate": 32.0,
+  "results": [
+    {
+      "question": "How much did I spend on groceries in 2024?",
+      "expected_value": "400",
+      "answer_type": "numeric",
+      "notes": "4 transactions: Whole Foods $80 + Trader Joes $70 + Safeway $50 + Costco $200",
+      "timestamp": "2026-01-29T06:25:20.436099",
+      "agent_answer": "I spent $400 on groceries in 2024.",
+      "validation": {
+        "passed": true,
+        "extracted": 400.0,
+        "expected": 400.0,
+        "difference": 0.0,
+        "tolerance": 0.01
+      },
+      "passed": true
+    },
+    {
+      "question": "How much did I spend on groceries in 2025?",
+      "expected_value": "400",
+      "answer_type": "numeric",
+      "notes": "3 transactions: Whole Foods $100 + Trader Joes $150 + Safeway $150",
+      "timestamp": "2026-01-29T06:25:27.314701",
+      "agent_answer": "I spent $400 on groceries in 2025.",
+      "validation": {
+        "passed": true,
+        "extracted": 400.0,
+        "expected": 400.0,
+        "difference": 0.0,
+        "tolerance": 0.01
+      },
+      "passed": true
+    },
+    {
+      "question": "How much did I spend on dining in 2024?",
+      "expected_value": "160",
+      "answer_type": "numeric",
+      "notes": "3 transactions: Starbucks $15 + Chipotle $25 + French Laundry $120",
+      "timestamp": "2026-01-29T06:25:34.252937",
+      "agent_answer": "```sql\nSELECT SUM(amount) AS total_spent FROM my_df WHERE amount < 0 AND ai_category = 'Dining' AND year = 2024\n```\n",
+      "validation": {
+        "passed": false,
+        "extracted": 0.0,
+        "expected": 160.0,
+        "difference": 160.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend on dining in 2025?",
+      "expected_value": "280",
+      "answer_type": "numeric",
+      "notes": "5 transactions: Starbucks $20 + Chipotle $30 + Romantic Bistro $150 + Doordash $50 + Blue Bottle $30",
+      "timestamp": "2026-01-29T06:25:40.205532",
+      "agent_answer": "```sql\nSELECT SUM(amount) AS total_spent\nFROM my_df\nWHERE amount < 0 AND ai_category = 'Dining' AND year = 2025\n```\n",
+      "validation": {
+        "passed": false,
+        "extracted": 0.0,
+        "expected": 280.0,
+        "difference": 280.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend on transportation in 2024?",
+      "expected_value": "110",
+      "answer_type": "numeric",
+      "notes": "2 transactions: Uber $50 + Chevron gas $60",
+      "timestamp": "2026-01-29T06:25:56.776316",
+      "agent_answer": "I spent $110 on transportation in 2024.",
+      "validation": {
+        "passed": true,
+        "extracted": 110.0,
+        "expected": 110.0,
+        "difference": 0.0,
+        "tolerance": 0.01
+      },
+      "passed": true
+    },
+    {
+      "question": "How much did I spend on transportation in 2025?",
+      "expected_value": "200",
+      "answer_type": "numeric",
+      "notes": "4 transactions: Uber x3 ($150) + Shell gas $75 + City Parking $25",
+      "timestamp": "2026-01-29T06:26:03.550093",
+      "agent_answer": "You spent $200 on transportation in 2025.",
+      "validation": {
+        "passed": true,
+        "extracted": 200.0,
+        "expected": 200.0,
+        "difference": 0.0,
+        "tolerance": 0.01
+      },
+      "passed": true
+    },
+    {
+      "question": "How much income did I receive in 2024?",
+      "expected_value": "3000",
+      "answer_type": "numeric",
+      "notes": "Single payroll deposit in January 2024",
+      "timestamp": "2026-01-29T06:26:10.632436",
+      "agent_answer": "You received $5,000 in income in 2024.",
+      "validation": {
+        "passed": false,
+        "extracted": 5000.0,
+        "expected": 3000.0,
+        "difference": 2000.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "How much income did I receive in 2025?",
+      "expected_value": "3000",
+      "answer_type": "numeric",
+      "notes": "Single payroll deposit in January 2025",
+      "timestamp": "2026-01-29T06:26:17.531224",
+      "agent_answer": "```sql\nSELECT SUM(amount) AS total_income\nFROM my_df\nWHERE amount > 0 AND year = 2025\n```",
+      "validation": {
+        "passed": false,
+        "extracted": 0.0,
+        "expected": 3000.0,
+        "difference": 3000.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "What is my year over year change in income?",
+      "expected_value": "0",
+      "answer_type": "numeric",
+      "notes": "Income is same in both years: $3000",
+      "timestamp": "2026-01-29T06:26:23.712836",
+      "agent_answer": "OK. In 2024, your total income was $5,000. In 2025, your total income was $3,050. This is a decrease of $1,950.\n",
+      "validation": {
+        "passed": false,
+        "extracted": 2024.0,
+        "expected": 0.0,
+        "difference": 2024.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend at Uber?",
+      "expected_value": "150",
+      "answer_type": "numeric",
+      "notes": "3 Uber trips at $50 each (1 in 2024, 2 in 2025)",
+      "timestamp": "2026-01-29T06:30:24.992081",
+      "agent_answer": "You spent $150 at Uber.",
+      "validation": {
+        "passed": true,
+        "extracted": 150.0,
+        "expected": 150.0,
+        "difference": 0.0,
+        "tolerance": 0.01
+      },
+      "passed": true
+    },
+    {
+      "question": "How much did I spend on coffee?",
+      "expected_value": "65",
+      "answer_type": "numeric",
+      "notes": "3 Starbucks: $15 (2024) + $20 (2025) and Blue Bottle $30 (2025)",
+      "timestamp": "2026-01-29T06:30:31.988936",
+      "agent_answer": "OK. I found that you spent $65 on coffee.",
+      "validation": {
+        "passed": true,
+        "extracted": 65.0,
+        "expected": 65.0,
+        "difference": 0.0,
+        "tolerance": 0.01
+      },
+      "passed": true
+    },
+    {
+      "question": "What was my total spending in 2024?",
+      "expected_value": "938.92",
+      "answer_type": "numeric",
+      "notes": "Sum of all negative amounts in 2024",
+      "timestamp": "2026-01-29T06:30:39.345884",
+      "agent_answer": "Your total spending in 2024 was $938.92.",
+      "validation": {
+        "passed": false,
+        "extracted": 2024.0,
+        "expected": 938.92,
+        "difference": 1085.08,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "What was my total spending in 2025?",
+      "expected_value": "1403.91",
+      "answer_type": "numeric",
+      "notes": "Sum of all negative amounts in 2025",
+      "timestamp": "2026-01-29T06:30:46.284410",
+      "agent_answer": "```sql\nSELECT SUM(amount) AS total_spent\nFROM my_df\nWHERE amount < 0 AND year = 2025\n```\n",
+      "validation": {
+        "passed": false,
+        "extracted": 0.0,
+        "expected": 1403.91,
+        "difference": 1403.91,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend on private jets?",
+      "expected_value": "",
+      "answer_type": "no_data",
+      "notes": "Category doesn't exist in data - edge case test",
+      "timestamp": "2026-01-29T06:30:52.533639",
+      "agent_answer": "I cannot directly answer your question because I do not have the ability to classify transactions as \"private jets\". I can only use the categories and subcategories that are available. Would you like me to search for travel expenses, or perhaps airfare?",
+      "validation": {
+        "passed": false,
+        "found_phrases": [],
+        "checked_phrases": [
+          "no transactions",
+          "no data",
+          "didn't find",
+          "haven't",
+          "don't have",
+          "not found",
+          "no spending",
+          "no records"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend in 2030?",
+      "expected_value": "",
+      "answer_type": "no_data",
+      "notes": "Future year - no data exists - edge case test",
+      "timestamp": "2026-01-29T06:30:58.716294",
+      "agent_answer": "I don't have any data for 2030. I can only access the transactions in the table.",
+      "validation": {
+        "passed": true,
+        "found_phrases": [
+          "don't have"
+        ],
+        "checked_phrases": [
+          "no transactions",
+          "no data",
+          "didn't find",
+          "haven't",
+          "don't have",
+          "not found",
+          "no spending",
+          "no records"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "question": "How much did I spend at SpaceX?",
+      "expected_value": "",
+      "answer_type": "no_data",
+      "notes": "Merchant doesn't exist in data - edge case test",
+      "timestamp": "2026-01-29T06:31:05.785113",
+      "agent_answer": "I did not find any transactions matching \"SpaceX\". Would you like me to search for a different merchant? Keep in mind that the exact name may be slightly different from what you expect.\n",
+      "validation": {
+        "passed": false,
+        "found_phrases": [],
+        "checked_phrases": [
+          "no transactions",
+          "no data",
+          "didn't find",
+          "haven't",
+          "don't have",
+          "not found",
+          "no spending",
+          "no records"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "question": "What are my top 3 expense categories in 2025?",
+      "expected_value": "Groceries; Dining; Shopping",
+      "answer_type": "contains",
+      "notes": "Top categories by total spend amount",
+      "timestamp": "2026-01-29T06:47:52.153839",
+      "agent_answer": "OK. In 2025, your top 3 expense categories were: Groceries ($-400), Shopping ($-300), and Dining ($-280).",
+      "validation": {
+        "passed": true,
+        "expected_items": [
+          "Groceries",
+          "Dining",
+          "Shopping"
+        ],
+        "found_items": [
+          "Groceries",
+          "Dining",
+          "Shopping"
+        ],
+        "missing_items": []
+      },
+      "passed": true
+    },
+    {
+      "question": "How many transactions did I have at Starbucks?",
+      "expected_value": "2",
+      "answer_type": "count",
+      "notes": "Exact count: 1 in 2024, 1 in 2025",
+      "timestamp": "2026-01-29T06:47:59.353727",
+      "agent_answer": "I do not have any transactions listed for Starbucks.",
+      "validation": {
+        "passed": false,
+        "error": "Could not extract count from answer",
+        "extracted": null,
+        "expected": 2
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend at Amazon in 2025?",
+      "expected_value": "150",
+      "answer_type": "numeric",
+      "notes": "$200 purchase - $50 refund = $150 net",
+      "timestamp": "2026-01-29T06:48:06.183351",
+      "agent_answer": "I spent $200 at Amazon in 2025.",
+      "validation": {
+        "passed": false,
+        "extracted": 200.0,
+        "expected": 150.0,
+        "difference": 50.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "What is my total Amazon spending?",
+      "expected_value": "300",
+      "answer_type": "numeric",
+      "notes": "2024: $150 + 2025: $200 - refund $50 = $300 net",
+      "timestamp": "2026-01-29T06:48:12.792082",
+      "agent_answer": "OK. It looks like you've spent $350 on Amazon.",
+      "validation": {
+        "passed": false,
+        "extracted": 350.0,
+        "expected": 300.0,
+        "difference": 50.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "What subscriptions am I spending on?",
+      "expected_value": "Netflix; iCloud; Comcast",
+      "answer_type": "contains",
+      "notes": "Recurring subscription services",
+      "timestamp": "2026-01-29T06:48:20.128582",
+      "agent_answer": "```sql\nSELECT ai_subcategory, SUM(amount) AS total_spent FROM my_df WHERE ai_category = 'Software Subscriptions' AND amount < 0 GROUP BY ai_subcategory ORDER BY total_spent ASC LIMIT 10\n```\n",
+      "validation": {
+        "passed": false,
+        "expected_items": [
+          "Netflix",
+          "iCloud",
+          "Comcast"
+        ],
+        "found_items": [],
+        "missing_items": [
+          "Netflix",
+          "iCloud",
+          "Comcast"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "question": "Wat are subscriptions I am currently paying for?",
+      "expected_value": "107.98",
+      "answer_type": "numeric",
+      "notes": "Netflix $15.99 + iCloud $2.99 + Comcast $89 = $107.98",
+      "timestamp": "2026-01-29T06:48:26.135337",
+      "agent_answer": "OK. It looks like you spent $5.98 on Cloud Storage.\n",
+      "validation": {
+        "passed": false,
+        "extracted": 5.98,
+        "expected": 107.98,
+        "difference": 102.0,
+        "tolerance": 0.5
+      },
+      "passed": false
+    },
+    {
+      "question": "How much did I spend on Netflix in 2025?",
+      "expected_value": "31.98",
+      "answer_type": "numeric",
+      "notes": "2 months: $15.99 x 2 (Jan and Feb 2025)",
+      "timestamp": "2026-01-29T06:48:33.144848",
+      "agent_answer": "OK. In 2025, you spent $31.98 on Netflix.",
+      "validation": {
+        "passed": false,
+        "extracted": 2025.0,
+        "expected": 31.98,
+        "difference": 1993.02,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "What are my utility expenses?",
+      "expected_value": "89",
+      "answer_type": "numeric",
+      "notes": "Only Comcast Internet per month",
+      "timestamp": "2026-01-29T06:48:40.034267",
+      "agent_answer": "Your total utility expenses are $267.00.",
+      "validation": {
+        "passed": false,
+        "extracted": 267.0,
+        "expected": 89.0,
+        "difference": 178.0,
+        "tolerance": 0.01
+      },
+      "passed": false
+    },
+    {
+      "question": "How many dining transactions in 2025?",
+      "expected_value": "5",
+      "answer_type": "count",
+      "notes": "Starbucks; Chipotle; Romantic Bistro; Doordash; Blue Bottle",
+      "timestamp": "2026-01-29T06:48:46.953320",
+      "agent_answer": "```sql\nSELECT COUNT(*) AS transaction_count\nFROM my_df\nWHERE ai_category = 'Dining' AND year = 2025\n```\n",
+      "validation": {
+        "passed": false,
+        "extracted": 2025,
+        "expected": 5
+      },
+      "passed": false
+    }
+  ]
+}

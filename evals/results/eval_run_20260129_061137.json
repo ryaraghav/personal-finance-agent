@@ -1,0 +1,260 @@
+{
+  "timestamp": "2026-01-29T06:11:37.044161",
+  "golden_dataset": "evals/golden_transactions.csv",
+  "total_tests": 25,
+  "passed": 0,
+  "failed": 25,
+  "pass_rate": 0.0,
+  "results": [
+    {
+      "question": "How much did I spend on groceries in 2024?",
+      "expected_value": "400",
+      "answer_type": "numeric",
+      "notes": "4 transactions: Whole Foods $80 + Trader Joes $70 + Safeway $50 + Costco $200",
+      "timestamp": "2026-01-29T06:11:37.042525",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on groceries in 2025?",
+      "expected_value": "400",
+      "answer_type": "numeric",
+      "notes": "3 transactions: Whole Foods $100 + Trader Joes $150 + Safeway $150",
+      "timestamp": "2026-01-29T06:11:37.043819",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on dining in 2024?",
+      "expected_value": "160",
+      "answer_type": "numeric",
+      "notes": "3 transactions: Starbucks $15 + Chipotle $25 + French Laundry $120",
+      "timestamp": "2026-01-29T06:11:37.043850",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on dining in 2025?",
+      "expected_value": "280",
+      "answer_type": "numeric",
+      "notes": "5 transactions: Starbucks $20 + Chipotle $30 + Romantic Bistro $150 + Doordash $50 + Blue Bottle $30",
+      "timestamp": "2026-01-29T06:11:37.043868",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on transportation in 2024?",
+      "expected_value": "110",
+      "answer_type": "numeric",
+      "notes": "2 transactions: Uber $50 + Chevron gas $60",
+      "timestamp": "2026-01-29T06:11:37.043883",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on transportation in 2025?",
+      "expected_value": "200",
+      "answer_type": "numeric",
+      "notes": "4 transactions: Uber x3 ($150) + Shell gas $75 + City Parking $25",
+      "timestamp": "2026-01-29T06:11:37.043898",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much income did I receive in 2024?",
+      "expected_value": "3000",
+      "answer_type": "numeric",
+      "notes": "Single payroll deposit in January 2024",
+      "timestamp": "2026-01-29T06:11:37.043912",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much income did I receive in 2025?",
+      "expected_value": "3000",
+      "answer_type": "numeric",
+      "notes": "Single payroll deposit in January 2025",
+      "timestamp": "2026-01-29T06:11:37.043925",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What is my year over year change in income?",
+      "expected_value": "0",
+      "answer_type": "numeric",
+      "notes": "Income is same in both years: $3000",
+      "timestamp": "2026-01-29T06:11:37.043939",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend at Uber?",
+      "expected_value": "150",
+      "answer_type": "numeric",
+      "notes": "3 Uber trips at $50 each (1 in 2024, 2 in 2025)",
+      "timestamp": "2026-01-29T06:11:37.043952",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on coffee?",
+      "expected_value": "65",
+      "answer_type": "numeric",
+      "notes": "3 Starbucks: $15 (2024) + $20 (2025) and Blue Bottle $30 (2025)",
+      "timestamp": "2026-01-29T06:11:37.043965",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What was my total spending in 2024?",
+      "expected_value": "938.92",
+      "answer_type": "numeric",
+      "notes": "Sum of all negative amounts in 2024",
+      "timestamp": "2026-01-29T06:11:37.043978",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What was my total spending in 2025?",
+      "expected_value": "1403.91",
+      "answer_type": "numeric",
+      "notes": "Sum of all negative amounts in 2025",
+      "timestamp": "2026-01-29T06:11:37.043992",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on private jets?",
+      "expected_value": "",
+      "answer_type": "no_data",
+      "notes": "Category doesn't exist in data - edge case test",
+      "timestamp": "2026-01-29T06:11:37.044004",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend in 2030?",
+      "expected_value": "",
+      "answer_type": "no_data",
+      "notes": "Future year - no data exists - edge case test",
+      "timestamp": "2026-01-29T06:11:37.044017",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend at SpaceX?",
+      "expected_value": "",
+      "answer_type": "no_data",
+      "notes": "Merchant doesn't exist in data - edge case test",
+      "timestamp": "2026-01-29T06:11:37.044030",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What are my top 3 expense categories in 2025?",
+      "expected_value": "Groceries; Dining; Shopping",
+      "answer_type": "contains",
+      "notes": "Top categories by total spend amount",
+      "timestamp": "2026-01-29T06:11:37.044044",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How many transactions did I have at Starbucks?",
+      "expected_value": "2",
+      "answer_type": "count",
+      "notes": "Exact count: 1 in 2024, 1 in 2025",
+      "timestamp": "2026-01-29T06:11:37.044057",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend at Amazon in 2025?",
+      "expected_value": "150",
+      "answer_type": "numeric",
+      "notes": "$200 purchase - $50 refund = $150 net",
+      "timestamp": "2026-01-29T06:11:37.044070",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What is my total Amazon spending?",
+      "expected_value": "300",
+      "answer_type": "numeric",
+      "notes": "2024: $150 + 2025: $200 - refund $50 = $300 net",
+      "timestamp": "2026-01-29T06:11:37.044083",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What subscriptions am I spending on?",
+      "expected_value": "Netflix; iCloud; Comcast",
+      "answer_type": "contains",
+      "notes": "Recurring subscription services",
+      "timestamp": "2026-01-29T06:11:37.044096",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "Wat are subscriptions I am currently paying for?",
+      "expected_value": "107.98",
+      "answer_type": "numeric",
+      "notes": "Netflix $15.99 + iCloud $2.99 + Comcast $89 = $107.98",
+      "timestamp": "2026-01-29T06:11:37.044108",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How much did I spend on Netflix in 2025?",
+      "expected_value": "31.98",
+      "answer_type": "numeric",
+      "notes": "2 months: $15.99 x 2 (Jan and Feb 2025)",
+      "timestamp": "2026-01-29T06:11:37.044123",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "What are my utility expenses?",
+      "expected_value": "89",
+      "answer_type": "numeric",
+      "notes": "Only Comcast Internet per month",
+      "timestamp": "2026-01-29T06:11:37.044136",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    },
+    {
+      "question": "How many dining transactions in 2025?",
+      "expected_value": "5",
+      "answer_type": "count",
+      "notes": "Starbucks; Chipotle; Romantic Bistro; Doordash; Blue Bottle",
+      "timestamp": "2026-01-29T06:11:37.044149",
+      "agent_answer": "ERROR: 'coroutine' object has no attribute 'id'",
+      "passed": false,
+      "error": "ERROR: 'coroutine' object has no attribute 'id'"
+    }
+  ]
+}

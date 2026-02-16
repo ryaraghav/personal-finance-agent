@@ -1,0 +1,39 @@
+date,description,amount,type,bank_category,ai_category,ai_subcategory,confidence,reasoning,source,month,year
+2024-01-01,Opening Balance,2000.0,Credit,Initial,Other,,high,Opening Balance is an account initialization,fake_checking_account,2024-01,2024
+2024-01-05,ACH Credit ACME CORP - PAYROLL,3000.0,Credit,Payroll,Income,,high,Payroll deposit - regular income,fake_checking_account,2024-01,2024
+2025-01-05,ACH Credit ACME CORP - PAYROLL,3000.0,Credit,Payroll,Income,,high,Payroll deposit - regular income,fake_checking_account,2025-01,2025
+2024-01-10,WHOLE FOODS MARKET,-80.0,Sale,Groceries,Groceries,Supermarket,high,Regular grocery shopping,fake_creditcard_1,2024-01,2024
+2024-01-15,TRADER JOE'S #862,-70.0,Sale,Groceries,Groceries,Organic/Natural Foods,high,Specialty grocery store,fake_creditcard_1,2024-01,2024
+2024-01-20,SAFEWAY #1234,-50.0,Sale,Groceries,Groceries,Supermarket,high,Regular grocery shopping,fake_creditcard_1,2024-01,2024
+2024-02-05,COSTCO WHOLESALE,-200.0,Sale,Groceries,Groceries,Warehouse Club (Costco),high,Bulk shopping at warehouse club,fake_creditcard_1,2024-02,2024
+2025-01-10,WHOLE FOODS MARKET,-100.0,Sale,Groceries,Groceries,Supermarket,high,Regular grocery shopping,fake_creditcard_1,2025-01,2025
+2025-02-15,TRADER JOE'S #862,-150.0,Sale,Groceries,Groceries,Organic/Natural Foods,high,Specialty grocery store,fake_creditcard_1,2025-02,2025
+2025-03-20,SAFEWAY #1234,-150.0,Sale,Groceries,Groceries,Supermarket,high,Regular grocery shopping,fake_creditcard_1,2025-03,2025
+2024-01-08,STARBUCKS STORE #5678,-15.0,Sale,Food & Drink,Dining,Coffee Shops/Cafes,high,Coffee shop purchase,fake_creditcard_1,2024-01,2024
+2024-01-22,CHIPOTLE MEXICAN GRILL,-25.0,Sale,Food & Drink,Dining,Fast Food/Casual,high,Fast casual restaurant,fake_creditcard_1,2024-01,2024
+2024-02-10,THE FRENCH LAUNDRY,-120.0,Sale,Food & Drink,Dining,Restaurants,high,Fine dining restaurant,fake_creditcard_1,2024-02,2024
+2025-01-12,STARBUCKS STORE #5678,-20.0,Sale,Food & Drink,Dining,Coffee Shops/Cafes,high,Coffee shop purchase,fake_creditcard_1,2025-01,2025
+2025-01-25,CHIPOTLE MEXICAN GRILL,-30.0,Sale,Food & Drink,Dining,Fast Food/Casual,high,Fast casual restaurant,fake_creditcard_1,2025-01,2025
+2025-02-14,ROMANTIC BISTRO,-150.0,Sale,Food & Drink,Dining,Restaurants,high,Fine dining for special occasion,fake_creditcard_1,2025-02,2025
+2025-03-08,DOORDASH *LOCAL DINER,-50.0,Sale,Food & Drink,Dining,Food Delivery,high,Food delivery service,fake_creditcard_1,2025-03,2025
+2025-03-22,BLUE BOTTLE COFFEE,-30.0,Sale,Food & Drink,Dining,Coffee Shops/Cafes,high,Specialty coffee shop,fake_creditcard_1,2025-03,2025
+2024-01-15,UBER *TRIP,-50.0,Sale,Travel,Transportation,Rideshare,high,Rideshare service,fake_creditcard_1,2024-01,2024
+2024-02-20,CHEVRON GAS STATION,-60.0,Sale,Gas,Transportation,Gas/Fuel,high,Gas station fuel purchase,fake_creditcard_1,2024-02,2024
+2025-01-18,UBER *TRIP,-50.0,Sale,Travel,Transportation,Rideshare,high,Rideshare service,fake_creditcard_1,2025-01,2025
+2025-02-25,UBER *TRIP,-50.0,Sale,Travel,Transportation,Rideshare,high,Rideshare service,fake_creditcard_1,2025-02,2025
+2025-03-10,SHELL GAS STATION,-75.0,Sale,Gas,Transportation,Gas/Fuel,high,Gas station fuel purchase,fake_creditcard_1,2025-03,2025
+2025-03-15,CITY PARKING METER,-25.0,Debit,Transportation,Transportation,Parking,high,Parking meter payment,fake_creditcard_2,2025-03,2025
+2024-01-12,ACH Debit Netflix Subscription,-15.99,Debit,Entertainment,Entertainment,Streaming (Video),high,Netflix streaming subscription,fake_checking_account,2024-01,2024
+2025-01-12,ACH Debit Netflix Subscription,-15.99,Debit,Entertainment,Entertainment,Streaming (Video),high,Netflix streaming subscription,fake_checking_account,2025-01,2025
+2025-02-12,ACH Debit Netflix Subscription,-15.99,Debit,Entertainment,Entertainment,Streaming (Video),high,Netflix streaming subscription,fake_checking_account,2025-02,2025
+2024-01-19,Apple iCloud Storage,-2.99,Debit,Utilities,Software Subscriptions,Cloud Storage,high,Cloud storage subscription,fake_checking_account,2024-01,2024
+2025-01-19,Apple iCloud Storage,-2.99,Debit,Utilities,Software Subscriptions,Cloud Storage,high,Cloud storage subscription,fake_checking_account,2025-01,2025
+2024-01-06,Comcast Internet Service,-89.0,Debit,Utilities,Utilities,Internet/Cable,high,Internet service provider,fake_checking_account,2024-01,2024
+2025-01-06,Comcast Internet Service,-89.0,Debit,Utilities,Utilities,Internet/Cable,high,Internet service provider,fake_checking_account,2025-01,2025
+2025-02-06,Comcast Internet Service,-89.0,Debit,Utilities,Utilities,Internet/Cable,high,Internet service provider,fake_checking_account,2025-02,2025
+2024-01-25,Amazon Marketplace,-150.0,Sale,Shopping,Shopping,Online Shopping,high,Amazon Marketplace online purchases,fake_creditcard_1,2024-01,2024
+2025-01-28,Amazon Marketplace,-200.0,Sale,Shopping,Shopping,Online Shopping,high,Amazon Marketplace online purchases,fake_creditcard_1,2025-01,2025
+2025-02-10,Amazon Marketplace,50.0,Credit,Shopping,Shopping,Online Shopping,high,Product return refund from Amazon,fake_creditcard_1,2025-02,2025
+2025-03-05,TARGET #1234,-100.0,Sale,Shopping,Shopping,Home/Furniture,high,Home goods purchase,fake_creditcard_1,2025-03,2025
+2024-01-01,CARD SERVICE FEE,-10.94,Fee,Fees,Fees,,high,Card service fee charges,fake_creditcard_1,2024-01,2024
+2025-01-01,CARD SERVICE FEE,-10.94,Fee,Fees,Fees,,high,Card service fee charges,fake_creditcard_1,2025-01,2025
