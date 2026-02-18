@@ -21,7 +21,7 @@ class VarianceCalculator:
                      Defaults to mock_data/budget_samples/
         """
         if data_dir is None:
-            self.data_dir = Path(__file__).parent.parent / "mock_data" / "budget_samples"
+            self.data_dir = Path(__file__).parent.parent / "mock_corp_fin_data" / "budget_samples"
         else:
             self.data_dir = Path(data_dir)
 
